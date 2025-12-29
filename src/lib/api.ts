@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:5000", // 👈 backend URL
+  baseURL: "https://nest-event-module.onrender.com", // 👈 backend URL
   headers: {
     "Content-Type": "application/json",
   },
